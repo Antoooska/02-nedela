@@ -47,3 +47,4 @@ if izvele in ['1', '2', '3', '4']:
         print("Kļūda: Ievadītā vērtība nav derīgs skaitlis!")
 else:
     print("Kļūda: Nepareiza izvēle, lūdzu izvēlies 1, 2, 3 vai 4.")
+ 
